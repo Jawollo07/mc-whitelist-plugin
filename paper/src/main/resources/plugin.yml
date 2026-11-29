@@ -1,0 +1,18 @@
+name: mc-whitelist-plugin
+version: 1.0.0-SNAPSHOT
+main: de.jawollo07.whitelistPlugin.Paper.WhitelistPaperPlugin
+api-version: '1.21'
+softdepend:
+  - floodgate
+commands:
+  whitelist:
+    description: Verwaltet die Whitelist
+    aliases:
+      - wh
+      - whpl
+    permission: whitelist.admin
+    usage: /whitelist help
+permissions:
+  whitelist.admin:
+    description: Erlaubt die Verwaltung der Whitelist
+    default: op
